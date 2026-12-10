@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6opifbu1v6bf"
-path="res://.godot/imported/elisa-spritesheett.png-9075573d9bb5d88564dd37e9b6e8c9f5.ctex"
+uid="uid://lvahuqvcvomj"
+path="res://.godot/imported/lavinia-spritesheett.png-735699165b1ae22e0f6f99bc9203ffa1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assest/sprites/player/elisa-spritesheett.png"
-dest_files=["res://.godot/imported/elisa-spritesheett.png-9075573d9bb5d88564dd37e9b6e8c9f5.ctex"]
+source_file="res://assest/sprites/player/lavinia-spritesheett.png"
+dest_files=["res://.godot/imported/lavinia-spritesheett.png-735699165b1ae22e0f6f99bc9203ffa1.ctex"]
 
 [params]
 
